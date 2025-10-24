@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "omer-cetin-io/al-folio-omer-cetin.github.io",
+    "data-repo": "omer-cetin-io/omer-cetin-io.github.io",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
